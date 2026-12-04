@@ -22,6 +22,7 @@ News
 <span id="-news"></span>
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 Two regular papers accepted by AAAI 2027.</li>
     <li><span class="news-date"><em>2026.07</em></span> 🎉🎉 One regular paper accepted by ECCV 2026.</li>
     <li><span class="news-date"><em>2026.05</em></span> 🎉🎉 One regular paper accepted by ICML 2026.</li>
     <li><span class="news-date"><em>2026.03</em></span> 🎉🎉 One regular paper and one Findings paper accepted by CVPR 2026.</li>
