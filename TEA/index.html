@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Training-free text template selection and allocation for urban scene segmentation under domain shift.">
+  <title>TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../project-shared/assets/style.css">
+  <style>
+    .table-scroll { overflow-x: auto; margin: 1.3rem 0 2rem; }
+    table { border-collapse: collapse; width: 100%; font-size: .94rem; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; font-weight: 700; margin-bottom: .6rem; }
+    th, td { padding: .5rem .65rem; border-bottom: 1px solid #dae0e6; white-space: nowrap; text-align: right; }
+    th:first-child { text-align: left; }
+    tbody th { font-weight: 500; }
+    .group th, thead { background: #f1f4f8; }
+    .tea-row { background: #edf7f1; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero" aria-label="TEA project">
+      <div class="hero-top">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">AAAI 2027</p>
+            <h1 class="title"><span class="title-mark">TEA</span><span class="title-punct">:</span> Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</h1>
+            <div class="buttons" aria-label="Project links">
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 3h9l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/>
+                      <path d="M15 3v5h5"/>
+                    </svg>
+                  </span>
+                  <span>Paper</span>
+                </span>
+              </span>
+              <a class="btn" href="https://github.com/Kimsure/TEA" target="_blank" rel="noopener noreferrer">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                  </span>
+                  <span>Code</span>
+                </span>
+              </a>
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path d="M12 2a1 1 0 0 1 .707.293l8 8A1 1 0 0 1 21 11v9a2 2 0 0 1-2 2h-4a1 1 0 0 1-1-1v-5h-4v5a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2v-9a1 1 0 0 1 .293-.707l8-8A1 1 0 0 1 12 2Zm0 2.414L5 11.414V20h3v-5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v5h3v-8.586l-7-7Z"/>
+                    </svg>
+                  </span>
+                  <span>Poster</span>
+                </span>
+              </span>
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 5h18"/>
+                      <path d="M8 3v4"/>
+                      <path d="M16 3v4"/>
+                      <rect x="3" y="7" width="18" height="14" rx="2" ry="2"/>
+                      <path d="M8 11h8"/>
+                      <path d="M8 15h5"/>
+                    </svg>
+                  </span>
+                  <span>Conference</span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-media section-narrow">
+        <img class="teaser-image" src="motivation.png" alt="Paired street scenes, visual features, road activation maps and benchmark scores">
+        <figcaption class="caption"><strong>Figure 1.</strong> Follow the road across each pair of scenes. Frozen visual features preserve its shape across changes in weather and light, but the same text prompt can activate different regions. The last heatmap shows the response after adaptive aggregation.</figcaption>
+      </figure>
+    </section>
+    <section id="abstract">
+      <h2 class="subtitle">Abstract</h2>
+      <div class="abstract-text"><p>Open-vocabulary domain generalized segmentation asks a model to recognize unfamiliar categories in unfamiliar environments. In urban scenes, weather and illumination can weaken the alignment between a class description and its pixels even when the visual features still delineate the object. TEA adapts the text guidance of frozen dino.txt without mask annotations or model training. A language model proposes descriptions, an anchor-based test selects those supported by unlabeled images, and an allocation step weights their predictions using evidence from each test image. Across seven benchmark settings, TEA reaches 48.9 average mIoU.</p></div>
+    </section>
+    <section id="method">
+      <h2 class="subtitle">Method Overview</h2>
+      <p class="content-block">Template evolution starts with category names and a set of generic anchor prompts. A language model proposes reusable descriptions such as a class seen on an urban street at night. On unlabeled images, TEA evaluates how confidently each candidate localizes classes and measures its agreement with the anchor predictions using Jensen–Shannon divergence. Admission depends on both the average improvement and how often the candidate improves on the anchors.</p>
+      <figure class="image-frame">
+        <img class="results-image" src="framework.png" alt="Template generation, anchor-gated selection and adaptive-weighted allocation">
+        <figcaption class="caption"><strong>Figure 2.</strong> The left and middle panels show how TEA builds its template pool. At inference, Sinkhorn normalization softly matches patches to templates. The amount and strength of supporting evidence determine a weight for each template in the image, and the weighted activation maps yield the segmentation.</figcaption>
+      </figure>
+    </section>
+    <section id="highlights">
+      <h2 class="subtitle">Highlights</h2>
+      <div class="content-grid">
+        <article class="content-card"><h3 class="subsection-title">Selection matters more than generation alone</h3><p>On ACDC-19, adding generated templates raises mIoU from 32.7 to 33.4. Screening them against anchors brings the score to 46.4.</p></article>
+        <article class="content-card"><h3 class="subsection-title">Image evidence guides aggregation</h3><p>A template that fires on one isolated patch has less support than one that responds consistently across a region. Adaptive weighting adds another 3.8 points on ACDC-19.</p></article>
+        <article class="content-card"><h3 class="subsection-title">Templates transfer across datasets</h3><p>Templates evolved on ACDC-19 reach 51.4 mIoU on BDD and 49.8 on Mapillary, averaged across the two vocabularies for each target.</p></article>
+      </div>
+    </section>
+    <section id="results">
+      <h2 class="subtitle">Results</h2>
+      <p class="content-block">Table 1 reports mIoU for seven urban segmentation settings. In the transductive protocol, TEA evolves templates using unlabeled images from the target domain. It reaches 48.9 average mIoU with a single frozen backbone and no mask post-processing. Mapi denotes Mapillary. An asterisk marks methods reimplemented with their original weights.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Table 1. Benchmark comparison (mIoU)"><table>
+        <caption>Table 1. Benchmark comparison (mIoU)</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">ACDC-19</th><th scope="col">BDD-19</th><th scope="col">Mapi-19</th><th scope="col">ACDC-41</th><th scope="col">BDD-41</th><th scope="col">Mapi-30</th><th scope="col">RoadWork-10</th><th scope="col">Avg.</th></tr></thead>
+        <tbody>
+          <tr class="group"><th colspan="9">Training-based methods</th></tr>
+          <tr><th scope="row">CATSeg+AdvStyle-CS7</th><td>37.2</td><td>43.2</td><td>44.6</td><td>48.0</td><td>47.9</td><td>36.0</td><td>36.5</td><td>41.9</td></tr>
+          <tr><th scope="row">CATSeg+AdvStyle-GTAV</th><td>38.2</td><td>43.8</td><td>51.1</td><td>49.2</td><td>54.2</td><td>39.1</td><td>34.3</td><td>44.3</td></tr>
+          <tr><th scope="row">CATSeg+DGInStyle-CS7</th><td>42.5</td><td>49.8</td><td>49.4</td><td>46.1</td><td>53.7</td><td>36.8</td><td>36.0</td><td>44.9</td></tr>
+          <tr><th scope="row">CATSeg+DGInStyle-GTAV</th><td>39.1</td><td>48.1</td><td>51.4</td><td>50.7</td><td>55.9</td><td>39.6</td><td>34.0</td><td>45.5</td></tr>
+          <tr><th scope="row">S²-Corr-CS7</th><td>44.6</td><td>50.1</td><td>56.2</td><td>52.3</td><td>58.6</td><td>42.0</td><td>38.6</td><td>48.9</td></tr>
+          <tr><th scope="row">S²-Corr-GTAV</th><td>40.4</td><td>48.6</td><td>54.5</td><td>51.3</td><td>56.4</td><td>42.4</td><td>36.7</td><td>47.2</td></tr>
+          <tr class="group"><th colspan="9">Training-free methods with single backbone</th></tr>
+          <tr><th scope="row">SCLIP*</th><td>25.1</td><td>28.0</td><td>31.7</td><td>28.9</td><td>34.5</td><td>25.7</td><td>24.0</td><td>28.3</td></tr>
+          <tr><th scope="row">ClearCLIP</th><td>26.7</td><td>28.3</td><td>27.0</td><td>33.5</td><td>34.0</td><td>26.6</td><td>21.6</td><td>28.2</td></tr>
+          <tr><th scope="row">NACLIP</th><td>33.3</td><td>35.3</td><td>41.0</td><td>36.9</td><td>43.1</td><td>33.6</td><td>26.2</td><td>35.6</td></tr>
+          <tr><th scope="row">SFP</th><td>34.5</td><td>32.7</td><td>40.3</td><td>40.6</td><td>45.8</td><td>34.1</td><td>30.1</td><td>36.9</td></tr>
+          <tr><th scope="row">SC-CLIP</th><td>33.2</td><td>35.8</td><td>40.8</td><td>40.6</td><td>44.0</td><td>33.1</td><td>29.9</td><td>36.8</td></tr>
+          <tr><th scope="row">VIP*</th><td>43.2</td><td>43.4</td><td>48.8</td><td>47.6</td><td>48.4</td><td>40.1</td><td>31.9</td><td>43.3</td></tr>
+          <tr class="group"><th colspan="9">Training-free methods with extra backbones</th></tr>
+          <tr><th scope="row">ProxyCLIP*</th><td>31.7</td><td>34.0</td><td>38.5</td><td>39.7</td><td>46.5</td><td>33.5</td><td>31.1</td><td>36.4</td></tr>
+          <tr><th scope="row">Trident</th><td>33.3</td><td>34.9</td><td>39.5</td><td>44.5</td><td>49.7</td><td>33.3</td><td>32.7</td><td>38.3</td></tr>
+          <tr><th scope="row">CLIPer</th><td>31.2</td><td>36.0</td><td>39.7</td><td>43.7</td><td>49.0</td><td>33.0</td><td>30.7</td><td>37.6</td></tr>
+          <tr class="group"><th colspan="9">Transductive evaluation</th></tr>
+          <tr><th scope="row">Baseline: dino.txt</th><td>32.7</td><td>33.5</td><td>34.6</td><td>47.2</td><td>49.8</td><td>34.6</td><td>29.9</td><td>37.5</td></tr>
+          <tr class="tea-row"><th scope="row">TEA</th><td>50.2</td><td>47.2</td><td>55.1</td><td>53.2</td><td>56.0</td><td>44.9</td><td>35.4</td><td>48.9</td></tr>
+        </tbody>
+      </table></div>
+      <p class="content-block">The inductive evaluation holds out the target dataset during template evolution. Each row below uses the same source template pool on all the other datasets. ACDC, BDD and Mapillary scores average their two evaluation vocabularies.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Table 2. Cross-dataset transfer (mIoU)"><table>
+        <caption>Table 2. Cross-dataset transfer (mIoU)</caption>
+        <thead><tr><th scope="col">Template source</th><th scope="col">ACDC</th><th scope="col">BDD</th><th scope="col">Mapillary</th><th scope="col">RoadWork-10</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ACDC-19</th><td>—</td><td>51.4</td><td>49.8</td><td>35.2</td></tr>
+          <tr><th scope="row">BDD-19</th><td>51.1</td><td>—</td><td>49.6</td><td>34.6</td></tr>
+          <tr><th scope="row">Mapi-19</th><td>51.4</td><td>51.3</td><td>—</td><td>34.9</td></tr>
+        </tbody>
+      </table></div>
+      <figure class="image-frame">
+        <img class="results-image" src="comparisons.png" alt="Segmentation masks from SFP, NACLIP, ProxyCLIP and TEA with input images and ground truth">
+        <figcaption class="caption"><strong>Figure 3.</strong> Each column follows the same street scene from the input image through four predictions to the ground truth. The left half uses Cityscapes categories. The right half uses the expanded vocabularies. Compare the continuity of road regions and the boundaries between walls and buildings.</figcaption>
+      </figure>
+    </section>
+    <section id="diagnostic-analysis">
+      <h2 class="subtitle">Diagnostic Analysis</h2>
+      <p class="content-block">Night is the most difficult ACDC condition for both the frozen baseline and TEA. Adaptive text guidance raises its score from 25.8 to 38.5 mIoU. The largest absolute improvement over the baseline occurs in rain, from 34.9 to 52.4.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Table 3. ACDC validation by condition (mIoU)"><table>
+        <caption>Table 3. ACDC validation by condition (mIoU)</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">Fog</th><th scope="col">Night</th><th scope="col">Rain</th><th scope="col">Snow</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">SCLIP</th><td>33.5</td><td>22.1</td><td>31.6</td><td>32.0</td></tr>
+          <tr><th scope="row">ClearCLIP</th><td>32.9</td><td>20.9</td><td>30.1</td><td>30.8</td></tr>
+          <tr><th scope="row">ProxyCLIP</th><td>36.4</td><td>24.5</td><td>34.8</td><td>35.4</td></tr>
+          <tr><th scope="row">SFP</th><td>38.9</td><td>25.6</td><td>36.8</td><td>37.2</td></tr>
+          <tr><th scope="row">SC-CLIP</th><td>39.1</td><td>25.1</td><td>37.0</td><td>36.8</td></tr>
+          <tr><th scope="row">Frozen dino.txt</th><td>35.4</td><td>25.8</td><td>34.9</td><td>35.2</td></tr>
+          <tr class="tea-row"><th scope="row">TEA</th><td>51.7</td><td>38.5</td><td>52.4</td><td>51.9</td></tr>
+        </tbody>
+      </table></div>
+      <p class="content-block">The component ablation keeps the backbone fixed and adds one stage per row. Anchor-gated selection produces the largest single gain on ACDC-19. Adaptive weighting improves all three settings after selection.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Table 4. Cumulative component ablation (mIoU)"><table>
+        <caption>Table 4. Cumulative component ablation (mIoU)</caption>
+        <thead><tr><th scope="col">Variant</th><th scope="col">ACDC-19</th><th scope="col">BDD-41</th><th scope="col">Mapi-30</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Frozen dino.txt with anchors</th><td>32.7</td><td>49.8</td><td>34.6</td></tr>
+          <tr><th scope="row">+ Template generation</th><td>33.4</td><td>50.9</td><td>36.9</td></tr>
+          <tr><th scope="row">+ Anchor-gated selection</th><td>46.4</td><td>54.0</td><td>41.6</td></tr>
+          <tr><th scope="row">+ Adaptive-weighted allocation</th><td>50.2</td><td>56.0</td><td>44.9</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+</body>
+</html>

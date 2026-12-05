@@ -95,6 +95,18 @@ Publications
 </div>
 
 <h3 id="publication">Publication</h3>
+<div class="publication-card" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" style="width: 320px; margin-right: 20px; flex: 0 0 auto;">
+      <img src="TEA/framework.png" alt="TEA template selection and allocation framework" style="width: 100%; height: auto;">
+    </div>
+    <div>
+      <strong>TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</strong><br>
+      <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
+      <a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a>
+    </div>
+  </div>
+</div>
 <!--
 <div class="publication-card" data-category="all">
   <div style="display: flex; align-items: center;">
@@ -214,6 +226,11 @@ Publications
 
 <div id="full-publications" class="publication-view" data-publication-view="list" hidden>
   <ul class="full-publication-list">
+    <li>
+      <span class="pub-list-badge">AAAI 2027</span>
+      <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
+      <span class="pub-list-links"><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
+    </li>
     <li>
       <span class="pub-list-badge">ECCV 2026</span>
       <span class="pub-list-title">Don't Starve the Boundaries: Boundary-Constrained Label Propagation for Weakly Supervised 3D Segmentation</span><br>
