@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Object-centric mask distillation for open-vocabulary detection and semantic segmentation.">
+  <title>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../project-shared/assets/style.css">
+  <style>
+    .table-scroll { overflow-x: auto; margin: 1.3rem 0 2rem; }
+    table { border-collapse: collapse; width: 100%; font-size: .94rem; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; font-weight: 700; margin-bottom: .6rem; }
+    th, td { padding: .5rem .65rem; border-bottom: 1px solid #dae0e6; white-space: nowrap; text-align: right; }
+    th:first-child { text-align: left; }
+    tbody th { font-weight: 500; }
+    thead { background: #f1f4f8; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero" aria-label="SAKI project">
+      <div class="hero-top">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">AAAI 2027</p>
+            <h1 class="title"><span class="title-mark">SAKI</span><span class="title-punct">:</span> Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</h1>
+            <div class="authors">
+              <span class="author-row">
+                <span class="author">Ruosen Liao<sup>1,2*</sup></span>
+                <span class="author">Shuo Jin<sup>1,2*</sup></span>
+                <span class="author">Siyue Yu<sup>1</sup></span>
+                <span class="author">Bingfeng Zhang<sup>3</sup></span>
+                <span class="author">Jimin Xiao<sup>1†</sup></span>
+              </span>
+              <span class="affiliations">
+                <span class="affiliation"><sup>1</sup> Xi’an Jiaotong-Liverpool University</span>
+                <span class="affiliation"><sup>2</sup> University of Liverpool</span>
+                <span class="affiliation"><sup>3</sup> China University of Petroleum</span>
+                <br><span class="affiliation">* Equal contribution · † Corresponding author</span>
+              </span>
+            </div>
+            <div class="buttons" aria-label="Project links">
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 3h9l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/>
+                      <path d="M15 3v5h5"/>
+                    </svg>
+                  </span>
+                  <span>Paper</span>
+                </span>
+              </span>
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                  </span>
+                  <span>Code</span>
+                </span>
+              </span>
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path d="M12 2a1 1 0 0 1 .707.293l8 8A1 1 0 0 1 21 11v9a2 2 0 0 1-2 2h-4a1 1 0 0 1-1-1v-5h-4v5a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2v-9a1 1 0 0 1 .293-.707l8-8A1 1 0 0 1 12 2Zm0 2.414L5 11.414V20h3v-5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v5h3v-8.586l-7-7Z"/>
+                    </svg>
+                  </span>
+                  <span>Poster</span>
+                </span>
+              </span>
+              <span class="btn btn-disabled" role="link" aria-disabled="true">
+                <span class="btn-copy">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 5h18"/>
+                      <path d="M8 3v4"/>
+                      <path d="M16 3v4"/>
+                      <rect x="3" y="7" width="18" height="14" rx="2" ry="2"/>
+                      <path d="M8 11h8"/>
+                      <path d="M8 15h5"/>
+                    </svg>
+                  </span>
+                  <span>Conference</span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-media section-narrow">
+        <img class="teaser-image" src="motivation.png" alt="Random crops can mix a person, a bird, and the background in one training target. Object-centric region masks give each class a more localized activation map.">
+        <figcaption class="caption"><strong>Figure 1.</strong> Random crops can mix a person, a bird, and the background in one training target. Object-centric region masks give each class a more localized activation map.</figcaption>
+      </figure>
+    </section>
+    <section id="abstract">
+      <h2 class="subtitle">Abstract</h2>
+      <p class="content-block">CLIP learns to match images with text, but a dense prediction model must also locate each concept. Random crops used for self-distillation can cut through an object or group it with unrelated background. SAKI uses a vision foundation model to identify coherent regions without manual masks. It distills both region-level language alignment and patch-level visual relationships into a CLIP image encoder. The resulting features support open-vocabulary object detection and semantic segmentation.</p>
+    </section>
+    <section id="method">
+      <h2 class="subtitle">Method Overview</h2>
+      <p class="content-block">SAKI applies K-means to patch features from a frozen vision foundation model (VFM) to produce disjoint region masks. For each region, a frozen CLIP teacher encodes a masked crop. The student learns to align its pooled regional features with the teacher’s classification token, while a second loss transfers the VFM’s within-region patch correlations. A relational loss also transfers similarities between patches within and across regions.</p>
+      <figure class="image-frame">
+        <img class="results-image" src="framework.png" alt="Semantic-aware masks define the regions shared by the CLIP teacher, the student encoder, and the VFM. The two distillation objectives train the student’s dense features.">
+        <figcaption class="caption"><strong>Figure 2.</strong> Semantic-aware masks define the regions shared by the CLIP teacher, the student encoder, and the VFM. The two distillation objectives train the student’s dense features.</figcaption>
+      </figure>
+    </section>
+    <section id="highlights">
+      <h2 class="subtitle">Highlights</h2>
+      <div class="content-grid">
+        <article class="content-card"><h3 class="subsection-title">A mask defines the teacher’s target</h3><p>Grouping patches by their visual features preserves irregular object shapes that a rectangular crop can split.</p></article>
+        <article class="content-card"><h3 class="subsection-title">One encoder, two downstream tasks</h3><p>The distilled ViT-B/16 image encoder transfers to F-ViT for detection and CAT-Seg for segmentation.</p></article>
+        <article class="content-card"><h3 class="subsection-title">Direct image–text matching</h3><p>With DINOv2-Reg-Base guidance, SAKI averages 43.3 mIoU over eight settings when pixels are classified by cosine similarity with text embeddings.</p></article>
+      </div>
+    </section>
+    <section id="results">
+      <h2 class="subtitle">Results</h2>
+      <figure class="image-frame">
+        <img class="results-image" src="detection.png" alt="Open-vocabulary detection. With F-ViT, SAKI scores 42.0 novel-category AP50 on OV-COCO and 27.8 rare-category mAP on OV-LVIS. Under the same detector, DeCLIP scores 41.1 and 26.8.">
+        <figcaption class="caption"><strong>Table 1.</strong> Open-vocabulary detection. With F-ViT, SAKI scores 42.0 novel-category AP50 on OV-COCO and 27.8 rare-category mAP on OV-LVIS. Under the same detector, DeCLIP scores 41.1 and 26.8.</figcaption>
+      </figure>
+      <figure class="image-frame">
+        <img class="results-image" src="segmentation.png" alt="Open-vocabulary segmentation with CAT-Seg. SAKI reaches 15.8 mIoU on ADE847 and 21.7 on Context459, the two largest label vocabularies in this comparison.">
+        <figcaption class="caption"><strong>Table 2.</strong> Open-vocabulary segmentation with CAT-Seg. SAKI reaches 15.8 mIoU on ADE847 and 21.7 on Context459, the two largest label vocabularies in this comparison.</figcaption>
+      </figure>
+      <figure class="image-frame">
+        <img class="results-image" src="direct-segmentation.png" alt="Direct segmentation by image–text cosine similarity. Over eight settings, SAKI averages 43.3 mIoU with DINOv2-Reg-Base and 42.9 with DINOv3-Base. DeCLIP averages 41.9.">
+        <figcaption class="caption"><strong>Table 3.</strong> Direct segmentation by image–text cosine similarity. Over eight settings, SAKI averages 43.3 mIoU with DINOv2-Reg-Base and 42.9 with DINOv3-Base. DeCLIP averages 41.9.</figcaption>
+      </figure>
+    </section>
+    <section id="diagnostic-analysis">
+      <h2 class="subtitle">Diagnostic Analysis</h2>
+      <figure class="image-frame">
+        <img class="results-image" src="similarity.png" alt="Patch similarity within and across concepts. SAKI preserves the coherent within-object structure visible in DINOv2 while separating patches from different concepts.">
+        <figcaption class="caption"><strong>Figure 3.</strong> Patch similarity within and across concepts. SAKI preserves the coherent within-object structure visible in DINOv2 while separating patches from different concepts.</figcaption>
+      </figure>
+      <figure class="image-frame">
+        <img class="results-image" src="confidence.png" alt="Teacher predictions for masked objects and random crops. Isolating the person or bird gives the classification token a clearer target when the two appear in the same scene.">
+        <figcaption class="caption"><strong>Figure 4.</strong> Teacher predictions for masked objects and random crops. Isolating the person or bird gives the classification token a clearer target when the two appear in the same scene.</figcaption>
+      </figure>
+      <figure class="image-frame">
+        <img class="results-image" src="geometry.png" alt="PCA of person, bird, and background features. The SAKI clusters are more compact within each object and more distinct across objects than the EVA-CLIP clusters.">
+        <figcaption class="caption"><strong>Figure 5.</strong> PCA of person, bird, and background features. The SAKI clusters are more compact within each object and more distinct across objects than the EVA-CLIP clusters.</figcaption>
+      </figure>
+      <div class="table-scroll" role="region" aria-label="Table 4. Object-level feature distances on COCO-Stuff" tabindex="0"><table>
+        <caption>Table 4. Object-level feature distances on COCO-Stuff</caption>
+        <thead><tr><th scope="col">Encoder</th><th scope="col">Within object ↓</th><th scope="col">Between objects ↑</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">EVA-CLIP</th><td>0.62</td><td>0.32</td></tr>
+          <tr><th scope="row">SAKI</th><td>0.33</td><td>0.68</td></tr>
+        </tbody>
+      </table></div>
+      <div class="table-scroll" role="region" aria-label="Table 5. Effect of perturbing the region masks (mIoU)" tabindex="0"><table>
+        <caption>Table 5. Effect of perturbing the region masks (mIoU)</caption>
+        <thead><tr><th scope="col">Dataset</th><th scope="col">Original</th><th scope="col">Merge</th><th scope="col">Separate</th><th scope="col">Background leak</th><th scope="col">Random</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">VOC20</th><td>86.9</td><td>84.3</td><td>84.6</td><td>86.4</td><td>54.5</td></tr>
+          <tr><th scope="row">ADE</th><td>22.3</td><td>20.6</td><td>20.2</td><td>21.9</td><td>12.7</td></tr>
+          <tr><th scope="row">COCO-Stuff</th><td>26.2</td><td>24.6</td><td>24.2</td><td>25.7</td><td>11.7</td></tr>
+        </tbody>
+      </table></div>
+      <p class="content-block">On VOC20, merging regions costs 2.6 mIoU, while assigning patches to random clusters costs 32.4. Retaining even partial object coverage preserves much of the benefit of the masks.</p>
+      <div class="table-scroll" role="region" aria-label="Table 6. Distillation loss ablation (mIoU)" tabindex="0"><table>
+        <caption>Table 6. Distillation loss ablation (mIoU)</caption>
+        <thead><tr><th scope="col">Training objectives</th><th scope="col">VOC20</th><th scope="col">ADE</th><th scope="col">COCO-Stuff</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Self-distillation</th><td>85.5</td><td>21.7</td><td>25.4</td></tr>
+          <tr><th scope="row">Self + correlation</th><td>85.7</td><td>21.9</td><td>25.3</td></tr>
+          <tr><th scope="row">Self + relational</th><td>86.3</td><td>21.8</td><td>25.7</td></tr>
+          <tr><th scope="row">Self + correlation + relational</th><td>86.9</td><td>22.3</td><td>26.2</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+</body>
+</html>
