@@ -17,6 +17,8 @@
     th, td { padding: .5rem .65rem; border-bottom: 1px solid #dae0e6; white-space: nowrap; text-align: right; }
     th:first-child { text-align: left; }
     tbody th { font-weight: 500; }
+    .reported-result { background: #edf7f1; font-weight: 700; }
+    .reported-result th { font-weight: 700; }
     thead { background: #f1f4f8; }
   </style>
 </head>
@@ -27,7 +29,10 @@
         <div class="hero-inner">
           <div class="hero-copy">
             <p class="eyebrow">AAAI 2027</p>
-            <h1 class="title"><span class="title-mark">SAKI</span><span class="title-punct">:</span> Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</h1>
+            <h1 class="title">
+              <span class="title-line"><span class="title-mark">SAKI</span><span class="title-punct">:</span> Semantic-Aware Mask Distillation</span>
+              <span class="title-line">for Open-Vocabulary Dense Perception</span>
+            </h1>
             <div class="authors">
               <span class="author-row">
                 <span class="author">Ruosen Liao<sup>1,2*</sup></span>
@@ -153,7 +158,7 @@
         <thead><tr><th scope="col">Encoder</th><th scope="col">Within object ↓</th><th scope="col">Between objects ↑</th></tr></thead>
         <tbody>
           <tr><th scope="row">EVA-CLIP</th><td>0.62</td><td>0.32</td></tr>
-          <tr><th scope="row">SAKI</th><td>0.33</td><td>0.68</td></tr>
+          <tr class="reported-result"><th scope="row">SAKI</th><td>0.33</td><td>0.68</td></tr>
         </tbody>
       </table></div>
       <div class="table-scroll" role="region" aria-label="Table 5. Effect of perturbing the region masks (mIoU)" tabindex="0"><table>
@@ -173,7 +178,7 @@
           <tr><th scope="row">Self-distillation</th><td>85.5</td><td>21.7</td><td>25.4</td></tr>
           <tr><th scope="row">Self + correlation</th><td>85.7</td><td>21.9</td><td>25.3</td></tr>
           <tr><th scope="row">Self + relational</th><td>86.3</td><td>21.8</td><td>25.7</td></tr>
-          <tr><th scope="row">Self + correlation + relational</th><td>86.9</td><td>22.3</td><td>26.2</td></tr>
+          <tr class="reported-result"><th scope="row">Self + correlation + relational</th><td>86.9</td><td>22.3</td><td>26.2</td></tr>
         </tbody>
       </table></div>
     </section>

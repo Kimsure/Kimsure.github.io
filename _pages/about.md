@@ -102,7 +102,7 @@ Publications
     </div>
     <div>
       <strong>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</strong><br>
-      <span class="pub-list-authors">Ruosen Liao*, <strong>Shuo Jin*</strong>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
+      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
       <a href="/SAKI/">[project]</a>
     </div>
@@ -242,7 +242,7 @@ Publications
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</span><br>
-      <span class="pub-list-authors">Ruosen Liao*, <strong>Shuo Jin*</strong>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
+      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span>
       <span class="pub-list-links"><a href="/SAKI/">[project]</a></span>
     </li>
     <li>
