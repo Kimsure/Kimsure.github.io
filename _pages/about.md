@@ -98,25 +98,25 @@ Publications
 <div class="publication-card" data-category="all">
   <div style="display: flex; align-items: center;">
     <div class="pub-media-rotator" style="width: 320px; margin-right: 20px; flex: 0 0 auto;">
-      <img src="SAKI/framework.png" alt="SAKI semantic-aware mask distillation framework" style="width: 100%; height: auto;">
-    </div>
-    <div>
-      <strong>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</strong><br>
-      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
-      <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
-      <a href="/SAKI/">[project]</a>
-    </div>
-  </div>
-</div>
-<div class="publication-card" data-category="all">
-  <div style="display: flex; align-items: center;">
-    <div class="pub-media-rotator" style="width: 320px; margin-right: 20px; flex: 0 0 auto;">
       <img src="TEA/framework.png" alt="TEA template selection and allocation framework" style="width: 100%; height: auto;">
     </div>
     <div>
       <strong>TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</strong><br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
       <a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a>
+    </div>
+  </div>
+</div>
+<div class="publication-card" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" style="width: 320px; margin-right: 20px; flex: 0 0 auto;">
+      <img src="SAKI/framework.png" alt="SAKI semantic-aware mask distillation framework" style="width: 100%; height: auto;">
+    </div>
+    <div>
+      <strong>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</strong><br>
+      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
+      <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
+      <a href="/SAKI/">[project]</a> <a href="https://github.com/Rossssson/SAKI">[code]</a>
     </div>
   </div>
 </div>
@@ -241,14 +241,14 @@ Publications
   <ul class="full-publication-list">
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
-      <span class="pub-list-title">SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</span><br>
-      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span>
-      <span class="pub-list-links"><a href="/SAKI/">[project]</a></span>
+      <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
+      <span class="pub-list-links"><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
-      <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
-      <span class="pub-list-links"><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
+      <span class="pub-list-title">SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</span><br>
+      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao</span>
+      <span class="pub-list-links"><a href="/SAKI/">[project]</a><a href="https://github.com/Rossssson/SAKI">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">ECCV 2026</span>
