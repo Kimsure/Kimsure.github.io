@@ -116,7 +116,7 @@ Publications
       <strong>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</strong><br>
       <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
-      <a href="/SAKI/">[project]</a> <a href="https://github.com/Rossssson/SAKI">[code]</a>
+      <a href="https://arxiv.org/abs/2612.06766v1">[paper]</a> <a href="/SAKI/">[project]</a> <a href="https://github.com/Rossssson/SAKI">[code]</a>
     </div>
   </div>
 </div>
@@ -248,7 +248,7 @@ Publications
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</span><br>
       <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao</span>
-      <span class="pub-list-links"><a href="/SAKI/">[project]</a><a href="https://github.com/Rossssson/SAKI">[code]</a></span>
+      <span class="pub-list-links"><a href="https://arxiv.org/abs/2612.06766v1">[paper]</a><a href="/SAKI/">[project]</a><a href="https://github.com/Rossssson/SAKI">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">ECCV 2026</span>
