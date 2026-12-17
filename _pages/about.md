@@ -102,8 +102,12 @@ Publications
     </div>
     <div>
       <strong>TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</strong><br>
+      <i style="font-size: 13px;"><a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Hao Zhu, Siyue Yu, Yi Dong, Meiqin Liu, Chao Yao, Jimin Xiao.</i><br>
+      TEA adapts text prompts to segment urban scenes across changing weather and lighting conditions without additional training.
+      <br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
-      <a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a>
+      <a href="/TEA/"><em>[project]</em></a>
+      <a href="https://github.com/Kimsure/TEA"><em>[code]</em></a>
     </div>
   </div>
 </div>
@@ -114,9 +118,13 @@ Publications
     </div>
     <div>
       <strong>SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</strong><br>
-      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao<sup>†</sup></span><br>
+      <i style="font-size: 13px;">Ruosen Liao*, <a href="{{ site.url }}" target="_blank"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao.</i><br>
+      SAKI uses object masks to distill CLIP features for open-vocabulary detection and segmentation.
+      <br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
-      <a href="https://arxiv.org/abs/2612.06766v1">[paper]</a> <a href="/SAKI/">[project]</a> <a href="https://github.com/Rossssson/SAKI">[code]</a>
+      <a href="https://arxiv.org/abs/2612.06766v1"><em>[paper]</em></a>
+      <a href="/SAKI/"><em>[project]</em></a>
+      <a href="https://github.com/Rossssson/SAKI"><em>[code]</em></a>
     </div>
   </div>
 </div>
@@ -242,12 +250,13 @@ Publications
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
+      <span class="pub-list-authors"><a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Hao Zhu, Siyue Yu, Yi Dong, Meiqin Liu, Chao Yao, Jimin Xiao.</span>
       <span class="pub-list-links"><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">SAKI: Semantic-Aware Mask Distillation for Open-Vocabulary Dense Perception</span><br>
-      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao</span>
+      <span class="pub-list-authors">Ruosen Liao*, <a href="{{ site.url }}" target="_blank"><strong>Shuo Jin*</strong></a>, Siyue Yu, Bingfeng Zhang, Jimin Xiao.</span>
       <span class="pub-list-links"><a href="https://arxiv.org/abs/2612.06766v1">[paper]</a><a href="/SAKI/">[project]</a><a href="https://github.com/Rossssson/SAKI">[code]</a></span>
     </li>
     <li>
