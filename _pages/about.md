@@ -92,6 +92,7 @@ Publications
       <br>
       <b><i style="color:#83a1c7;">ICLR 2027 &nbsp;</i></b>
       <a href="https://arxiv.org/abs/2610.14651"><em>[paper]</em></a>
+      <a href="https://github.com/MiSsU-HH/TAG_SAM3"><em>[code]</em></a>
     </div>
   </div>
 </div>
@@ -253,7 +254,7 @@ Publications
       <span class="pub-list-badge">ICLR 2027</span>
       <span class="pub-list-title">TAG: Calibrating SAM3 for Universal Image Segmentation without Dense Supervision</span><br>
       <span class="pub-list-authors">Hao Zhu, Heyu Sun, <a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Jiayu Xiao, Feng Dai.</span>
-      <span class="pub-list-links"><a href="https://arxiv.org/abs/2610.14651">[paper]</a></span>
+      <span class="pub-list-links"><a href="https://arxiv.org/abs/2610.14651">[paper]</a><a href="https://github.com/MiSsU-HH/TAG_SAM3">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
