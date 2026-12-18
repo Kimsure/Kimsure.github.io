@@ -22,6 +22,7 @@ News
 <span id="-news"></span>
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 One regular paper accepted by ICLR 2027.</li>
     <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 Two regular papers accepted by AAAI 2027.</li>
     <li><span class="news-date"><em>2026.07</em></span> 🎉🎉 One regular paper accepted by ECCV 2026.</li>
     <li><span class="news-date"><em>2026.05</em></span> 🎉🎉 One regular paper accepted by ICML 2026.</li>
@@ -78,7 +79,7 @@ Publications
 (* equal contribution · &Dagger; project leader)
 
 <div id="core-publications" class="publication-view" data-publication-view="core">
-<h3 id="preprint">Preprint</h3>
+<h3 id="publication">Publication</h3>
 <div class="publication-card" data-category="all">
   <div style="display: flex; align-items: center;">
     <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
@@ -89,12 +90,12 @@ Publications
       <i style="font-size: 13px;">Hao Zhu, Heyu Sun, <a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Jiayu Xiao, Feng Dai.</i><br>
       Calibrating SAM3 for universal image segmentation with image-level supervision and confidence-weighted distillation.
       <br>
-      <a href="https://arxiv.org/abs/2610.14651"><em>[arxiv]</em></a>
+      <b><i style="color:#83a1c7;">ICLR 2027 &nbsp;</i></b>
+      <a href="https://arxiv.org/abs/2610.14651"><em>[paper]</em></a>
     </div>
   </div>
 </div>
 
-<h3 id="publication">Publication</h3>
 <div class="publication-card" data-category="all">
   <div style="display: flex; align-items: center;">
     <div class="pub-media-rotator" style="width: 320px; margin-right: 20px; flex: 0 0 auto;">
@@ -248,6 +249,12 @@ Publications
 
 <div id="full-publications" class="publication-view" data-publication-view="list" hidden>
   <ul class="full-publication-list">
+    <li>
+      <span class="pub-list-badge">ICLR 2027</span>
+      <span class="pub-list-title">TAG: Calibrating SAM3 for Universal Image Segmentation without Dense Supervision</span><br>
+      <span class="pub-list-authors">Hao Zhu, Heyu Sun, <a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Jiayu Xiao, Feng Dai.</span>
+      <span class="pub-list-links"><a href="https://arxiv.org/abs/2610.14651">[paper]</a></span>
+    </li>
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>

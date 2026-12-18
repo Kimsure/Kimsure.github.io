@@ -36,18 +36,19 @@
               <span class="author-row">
                 <span class="author">Shuo Jin<sup>1,2</sup></span>
                 <span class="author">Hao Zhu<sup>3</sup></span>
-                <span class="author">Siyue Yu<sup>1</sup></span>
+                <span class="author">Siyue Yu<sup>1*</sup></span>
                 <span class="author">Yi Dong<sup>2</sup></span>
                 <span class="author">Meiqin Liu<sup>4</sup></span>
                 <span class="author">Chao Yao<sup>5</sup></span>
                 <span class="author">Jimin Xiao<sup>1</sup></span>
               </span>
               <span class="affiliations">
-                <span class="affiliation"><sup>1</sup> Xi’an Jiaotong-Liverpool University</span>
-                <span class="affiliation"><sup>2</sup> University of Liverpool</span>
+                <span class="affiliation"><sup>1</sup> Academy of Artificial Intelligence and Advanced Technology, Xi’an Jiaotong-Liverpool University</span>
+                <span class="affiliation"><sup>2</sup> School of Computer Science and Informatics, University of Liverpool</span>
                 <span class="affiliation"><sup>3</sup> Institute of Computing Technology, Chinese Academy of Sciences</span>
                 <span class="affiliation"><sup>4</sup> Institute of Information Science, Beijing Jiaotong University</span>
-                <span class="affiliation"><sup>5</sup> University of Science and Technology Beijing</span>
+                <span class="affiliation"><sup>5</sup> School of Computer &amp; Communication Engineering, University of Science and Technology Beijing</span>
+                <br><span class="affiliation">* Corresponding author</span>
               </span>
             </div>
             <div class="buttons" aria-label="Project links">
@@ -108,11 +109,11 @@
     </section>
     <section id="abstract">
       <h2 class="subtitle">Abstract</h2>
-      <div class="abstract-text"><p>Open-vocabulary domain generalized segmentation asks a model to recognize unfamiliar categories in unfamiliar environments. In urban scenes, weather and illumination can weaken the alignment between a class description and its pixels even when the visual features still delineate the object. TEA adapts the text guidance of frozen dino.txt without mask annotations or model training. A language model proposes descriptions, an anchor-based test selects those supported by unlabeled images, and an allocation step weights their predictions using evidence from each test image. Across seven benchmark settings, TEA reaches 48.9 average mIoU.</p></div>
+      <div class="abstract-text"><p>Open-vocabulary domain generalized segmentation asks a model to recognize unfamiliar categories in unfamiliar environments. In urban scenes, weather and illumination can weaken the alignment between a class description and its pixels even when the visual features still delineate the object. TEA adapts the text guidance of frozen dino.txt without mask annotations or model training. A language model proposes descriptions, an anchor-based test selects those supported by unlabeled images, and an allocation step weights their predictions using evidence from each test image. Across seven benchmark settings, TEA reaches 48.7 average mIoU, 5.4 points above VIP.</p></div>
     </section>
     <section id="method">
       <h2 class="subtitle">Method Overview</h2>
-      <p class="content-block">Template evolution starts with category names and a set of generic anchor prompts. A language model proposes reusable descriptions such as a class seen on an urban street at night. On unlabeled images, TEA evaluates how confidently each candidate localizes classes and measures its agreement with the anchor predictions using Jensen–Shannon divergence. Admission depends on both the average improvement and how often the candidate improves on the anchors.</p>
+      <p class="content-block">Template evolution starts with category names and a set of generic anchor prompts. A language model proposes reusable descriptions such as a class seen on an urban street at night. On unlabeled images, TEA evaluates how confidently each candidate localizes classes and measures its agreement with the anchor predictions using Jensen–Shannon divergence. TEA keeps a candidate only if it improves the average admission score over the anchors and beats them on more than half of the unlabeled images.</p>
       <figure class="image-frame">
         <img class="results-image" src="framework.png" alt="Template generation, anchor-gated selection and adaptive-weighted allocation">
         <figcaption class="caption"><strong>Figure 2.</strong> The left and middle panels show how TEA builds its template pool. At inference, Sinkhorn normalization softly matches patches to templates. The amount and strength of supporting evidence determine a weight for each template in the image, and the weighted activation maps yield the segmentation.</figcaption>
@@ -122,13 +123,13 @@
       <h2 class="subtitle">Highlights</h2>
       <div class="content-grid">
         <article class="content-card"><h3 class="subsection-title">Selection matters more than generation alone</h3><p>On ACDC-19, adding generated templates raises mIoU from 32.7 to 33.4. Screening them against anchors brings the score to 46.4.</p></article>
-        <article class="content-card"><h3 class="subsection-title">Image evidence guides aggregation</h3><p>A template that fires on one isolated patch has less support than one that responds consistently across a region. Adaptive weighting adds another 3.8 points on ACDC-19.</p></article>
-        <article class="content-card"><h3 class="subsection-title">Templates transfer across datasets</h3><p>Templates evolved on ACDC-19 reach 51.4 mIoU on BDD and 49.8 on Mapillary, averaged across the two vocabularies for each target.</p></article>
+        <article class="content-card"><h3 class="subsection-title">Image evidence guides aggregation</h3><p>A template that fires on one isolated patch has less support than one that responds consistently across a region. Adaptive weighting adds another 3.6 points on ACDC-19.</p></article>
+        <article class="content-card"><h3 class="subsection-title">Templates transfer across datasets</h3><p>Templates evolved on ACDC-19 reach 51.3 mIoU on BDD and 49.7 on Mapillary, averaged across the two vocabularies for each target.</p></article>
       </div>
     </section>
     <section id="results">
       <h2 class="subtitle">Results</h2>
-      <p class="content-block">Table 1 reports mIoU for seven urban segmentation settings. In the transductive protocol, TEA evolves templates using unlabeled images from the target domain. It reaches 48.9 average mIoU with a single frozen backbone and no mask post-processing. Mapi denotes Mapillary. An asterisk marks methods reimplemented with their original weights.</p>
+      <p class="content-block">Table 1 reports mIoU for seven urban segmentation settings. In the transductive protocol, TEA evolves templates on unlabeled images using the Cityscapes vocabulary and transfers them to the expanded vocabulary of the same domain, for example from ACDC-19 to ACDC-41. It reaches 48.7 average mIoU with a single frozen backbone and no mask post-processing. Mapi denotes Mapillary. An asterisk marks methods reimplemented with their original weights.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Table 1. Benchmark comparison (mIoU)"><table>
         <caption>Table 1. Benchmark comparison (mIoU)</caption>
         <thead><tr><th scope="col">Method</th><th scope="col">ACDC-19</th><th scope="col">BDD-19</th><th scope="col">Mapi-19</th><th scope="col">ACDC-41</th><th scope="col">BDD-41</th><th scope="col">Mapi-30</th><th scope="col">RoadWork-10</th><th scope="col">Avg.</th></tr></thead>
@@ -153,7 +154,7 @@
           <tr><th scope="row">CLIPer</th><td>31.2</td><td>36.0</td><td>39.7</td><td>43.7</td><td>49.0</td><td>33.0</td><td>30.7</td><td>37.6</td></tr>
           <tr class="group"><th colspan="9">Transductive evaluation</th></tr>
           <tr><th scope="row">Baseline: dino.txt</th><td>32.7</td><td>33.5</td><td>34.6</td><td>47.2</td><td>49.8</td><td>34.6</td><td>29.9</td><td>37.5</td></tr>
-          <tr class="tea-row"><th scope="row">TEA</th><td>50.2</td><td>47.2</td><td>55.1</td><td>53.2</td><td>56.0</td><td>44.9</td><td>35.4</td><td>48.9</td></tr>
+          <tr class="tea-row"><th scope="row">TEA</th><td>50.0</td><td>47.1</td><td>54.9</td><td>53.1</td><td>55.9</td><td>44.8</td><td>35.4</td><td>48.7</td></tr>
         </tbody>
       </table></div>
       <p class="content-block">The inductive evaluation holds out the target dataset during template evolution. Each row below uses the same source template pool on all the other datasets. ACDC, BDD and Mapillary scores average their two evaluation vocabularies.</p>
@@ -161,9 +162,9 @@
         <caption>Table 2. Cross-dataset transfer (mIoU)</caption>
         <thead><tr><th scope="col">Template source</th><th scope="col">ACDC</th><th scope="col">BDD</th><th scope="col">Mapillary</th><th scope="col">RoadWork-10</th></tr></thead>
         <tbody>
-          <tr><th scope="row">ACDC-19</th><td>—</td><td>51.4</td><td>49.8</td><td>35.2</td></tr>
-          <tr><th scope="row">BDD-19</th><td>51.1</td><td>—</td><td>49.6</td><td>34.6</td></tr>
-          <tr><th scope="row">Mapi-19</th><td>51.4</td><td>51.3</td><td>—</td><td>34.9</td></tr>
+          <tr><th scope="row">ACDC-19</th><td>—</td><td>51.3</td><td>49.7</td><td>35.2</td></tr>
+          <tr><th scope="row">BDD-19</th><td>51.0</td><td>—</td><td>49.5</td><td>34.6</td></tr>
+          <tr><th scope="row">Mapi-19</th><td>51.3</td><td>51.2</td><td>—</td><td>35.0</td></tr>
         </tbody>
       </table></div>
       <figure class="image-frame">
@@ -173,7 +174,7 @@
     </section>
     <section id="diagnostic-analysis">
       <h2 class="subtitle">Diagnostic Analysis</h2>
-      <p class="content-block">Night is the most difficult ACDC condition for both the frozen baseline and TEA. Adaptive text guidance raises its score from 25.8 to 38.5 mIoU. The largest absolute improvement over the baseline occurs in rain, from 34.9 to 52.4.</p>
+      <p class="content-block">Night is the most difficult ACDC condition for both the frozen baseline and TEA. Adaptive text guidance raises its score from 25.8 to 38.5 mIoU. The largest absolute improvement over the baseline occurs in rain, from 34.9 to 52.5.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Table 3. ACDC validation by condition (mIoU)"><table>
         <caption>Table 3. ACDC validation by condition (mIoU)</caption>
         <thead><tr><th scope="col">Method</th><th scope="col">Fog</th><th scope="col">Night</th><th scope="col">Rain</th><th scope="col">Snow</th></tr></thead>
@@ -184,7 +185,7 @@
           <tr><th scope="row">SFP</th><td>38.9</td><td>25.6</td><td>36.8</td><td>37.2</td></tr>
           <tr><th scope="row">SC-CLIP</th><td>39.1</td><td>25.1</td><td>37.0</td><td>36.8</td></tr>
           <tr><th scope="row">Frozen dino.txt</th><td>35.4</td><td>25.8</td><td>34.9</td><td>35.2</td></tr>
-          <tr class="tea-row"><th scope="row">TEA</th><td>51.7</td><td>38.5</td><td>52.4</td><td>51.9</td></tr>
+          <tr class="tea-row"><th scope="row">TEA</th><td>51.7</td><td>38.5</td><td>52.5</td><td>51.9</td></tr>
         </tbody>
       </table></div>
       <p class="content-block">The component ablation keeps the backbone fixed and adds one stage per row. Anchor-gated selection produces the largest single gain on ACDC-19. Adaptive weighting improves all three settings after selection.</p>
@@ -195,10 +196,25 @@
           <tr><th scope="row">Frozen dino.txt with anchors</th><td>32.7</td><td>49.8</td><td>34.6</td></tr>
           <tr><th scope="row">+ Template generation</th><td>33.4</td><td>50.9</td><td>36.9</td></tr>
           <tr><th scope="row">+ Anchor-gated selection</th><td>46.4</td><td>54.0</td><td>41.6</td></tr>
-          <tr><th scope="row">+ Adaptive-weighted allocation</th><td>50.2</td><td>56.0</td><td>44.9</td></tr>
+          <tr><th scope="row">+ Adaptive-weighted allocation</th><td>50.0</td><td>55.9</td><td>44.8</td></tr>
         </tbody>
       </table></div>
     </section>
+
+    <section id="citation">
+      <h2 class="subtitle">Citation</h2>
+      <div class="bibtex-box">
+        <button class="copy-btn" type="button" data-copy-target="bibtex-entry">Copy</button>
+        <pre><code id="bibtex-entry">@article{jin2026tea,
+  title   = {{TEA}: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes},
+  author  = {Jin, Shuo and Zhu, Hao and Yu, Siyue and Dong, Yi and Liu, Meiqin and Yao, Chao and Xiao, Jimin},
+  journal = {arXiv preprint arXiv:2612.28023},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.28023}
+}</code></pre>
+      </div>
+    </section>
   </main>
+  <script src="../project-shared/assets/main.js"></script>
 </body>
 </html>
