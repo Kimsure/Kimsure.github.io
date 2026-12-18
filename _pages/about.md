@@ -106,6 +106,7 @@ Publications
       TEA adapts text prompts to segment urban scenes across changing weather and lighting conditions without additional training.
       <br>
       <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
+      <a href="https://arxiv.org/abs/2612.28023"><em>[paper]</em></a>
       <a href="/TEA/"><em>[project]</em></a>
       <a href="https://github.com/Kimsure/TEA"><em>[code]</em></a>
     </div>
@@ -251,7 +252,7 @@ Publications
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
       <span class="pub-list-authors"><a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Hao Zhu, Siyue Yu, Yi Dong, Meiqin Liu, Chao Yao, Jimin Xiao.</span>
-      <span class="pub-list-links"><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
+      <span class="pub-list-links"><a href="https://arxiv.org/abs/2612.28023">[paper]</a><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">AAAI 2027</span>
