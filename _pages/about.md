@@ -337,7 +337,7 @@ Patents
 Services
 --------
 <span id="-Social"></span>
-- Reviewer for IEEE T-IP, ACM MM 2025, ICCV 2025, AAAI 2026/2027, CVPR 2025/2026, and ICLR 2027.
+- Reviewer for IEEE T-IP, T-CSVT, ACM MM 2025, ICCV 2025, AAAI 2026/2027, CVPR 2025/2026, and ICLR 2027.
 
 Teaching
 --------
