@@ -22,6 +22,7 @@ News
 <span id="-news"></span>
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 TEA selected for an oral presentation at AAAI 2027. Many thanks to all co-authors!</li>
     <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 One regular paper accepted by ICLR 2027.</li>
     <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 Two regular papers accepted by AAAI 2027.</li>
     <li><span class="news-date"><em>2026.07</em></span> 🎉🎉 One regular paper accepted by ECCV 2026.</li>
@@ -107,7 +108,7 @@ Publications
       <i style="font-size: 13px;"><a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Hao Zhu, Siyue Yu, Yi Dong, Meiqin Liu, Chao Yao, Jimin Xiao.</i><br>
       TEA adapts text prompts to segment urban scenes across changing weather and lighting conditions without additional training.
       <br>
-      <b><i style="color:#83a1c7;">AAAI 2027 &nbsp;</i></b>
+      <b><i style="color:#83a1c7;">AAAI 2027 Oral &nbsp;</i></b>
       <a href="https://arxiv.org/abs/2612.28023"><em>[paper]</em></a>
       <a href="/TEA/"><em>[project]</em></a>
       <a href="https://github.com/Kimsure/TEA"><em>[code]</em></a>
@@ -260,6 +261,7 @@ Publications
       <span class="pub-list-badge">AAAI 2027</span>
       <span class="pub-list-title">TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes</span><br>
       <span class="pub-list-authors"><a href="{{ site.url }}" target="_blank"><strong>Shuo Jin</strong></a>, Hao Zhu, Siyue Yu, Yi Dong, Meiqin Liu, Chao Yao, Jimin Xiao.</span>
+      <span class="pub-list-note">Oral.</span>
       <span class="pub-list-links"><a href="https://arxiv.org/abs/2612.28023">[paper]</a><a href="/TEA/">[project]</a> <a href="https://github.com/Kimsure/TEA">[code]</a></span>
     </li>
     <li>
